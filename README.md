@@ -1,5 +1,7 @@
 # Employee-Management-system
-This is an Employee management system using Springboot.
+This is an Employee management system using Springboot REST API.
+
+In this project I have performed CRUD operations with REST APIs
 
 Technology Stack:
 1. Java
